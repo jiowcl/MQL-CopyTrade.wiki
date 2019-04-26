@@ -17,3 +17,17 @@
 | `InvertOrder`             | Invert original orders |
 | `MinFreeMargin`           | Minimum free margin to open a new order |
 | `SymbolPrefixAdjust`      | Adjust the Symbol Name between A broker and B broker |
+
+# Example
+
+Copy Symbol `EURUSD` from Publisher.
+
+<pre>
+AllowSymbols = EURUSD
+</pre>
+
+Copy Symbol `EURUSD` and `USDJPY` from Publisher.
+
+<pre>
+AllowSymbols = EURUSD,USDJPY
+</pre>
