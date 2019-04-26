@@ -9,6 +9,12 @@
 
 # Example
 
+Bind a IP address for MT4 login under Computer IP address `192.168.50.61`.
+
+<pre>
+Server = tcp://*:5559
+</pre>
+
 Copy Symbol `EURUSD`.
 
 <pre>
