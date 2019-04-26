@@ -31,3 +31,9 @@ Copy Symbol `EURUSD` and `USDJPY` from Publisher.
 <pre>
 AllowSymbols = EURUSD,USDJPY
 </pre>
+
+Adjust Symbol Prefix from Publisher, copy order `EURUSDq` as `EURUSDx`
+
+<pre>
+SymbolPrefixAdjust = q=x
+</pre> 
