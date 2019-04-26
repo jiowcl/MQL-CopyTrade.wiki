@@ -9,7 +9,7 @@
 
 # Example
 
-Only copy Symbol `EURUSD`.
+Copy Symbol `EURUSD`.
 
 <pre>
 AllowSymbols = EURUSD
