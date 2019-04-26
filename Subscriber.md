@@ -20,6 +20,12 @@
 
 # Example
 
+Subscribe the order from Computer IP address `192.168.50.61`.
+
+<pre>
+Server = tcp://192.168.50.61:5559
+</pre>
+
 Copy Symbol `EURUSD` from Publisher.
 
 <pre>
