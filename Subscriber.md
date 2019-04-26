@@ -1,4 +1,4 @@
-# Subscriber Options
+# Subscriber Options for MT4
 
 | Properties | Description |
 | --- | --- |
