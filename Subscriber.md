@@ -1,0 +1,19 @@
+# Subscriber Options
+
+| Properties | Description |
+| --- | --- |
+| `Server`                  | Subscribe the Publisher server IP address |
+| `ServerDelayMilliseconds` | Subscriber from Publisher delay milliseconds |
+| `ServerReal`              | Under real server |
+| `SignalAccount`           | Subscribe the Publisher MT4 account |
+| `MinLots`                 | Limit the minimum lots |
+| `MaxLots`                 | Limit the maximum lots |
+| `PercentLots`             | Lots Percent from Publisher lots |
+| `Slippage`                |  |
+| `AllowOpenTrade`          | Allow open a new order |
+| `AllowCloseTrade`         | Allow close a order |
+| `AllowModifyTrade`        | Allow modify a order |
+| `AllowSymbols`            | Allow trading Symbols |
+| `InvertOrder`             | Invert original orders |
+| `MinFreeMargin`           | Minimum free margin to open a new order |
+| `SymbolPrefixAdjust`      | Adjust the Symbol Name between A broker and B broker |
