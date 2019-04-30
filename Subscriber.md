@@ -43,3 +43,10 @@ Adjust Symbol Prefix from Publisher, copy the order `EURUSDq` as `EURUSDx`.
 <pre>
 SymbolPrefixAdjust = q=x
 </pre>
+
+Invert original orders, copy the order `Buy EURUSD` as `Sell EURUSD`.
+
+<pre>
+InvertOrder = true
+</pre>
+
