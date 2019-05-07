@@ -50,3 +50,6 @@ Invert original orders, copy the order `Buy EURUSD` as `Sell EURUSD`.
 InvertOrder = true
 </pre>
 
+# Development
+
+Subscriber [examples](https://github.com/jiowcl/MQL-CopyTrade/tree/master/Example)
