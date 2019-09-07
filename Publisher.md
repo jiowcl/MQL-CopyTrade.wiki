@@ -26,3 +26,5 @@ Copy Symbol `EURUSD` and `USDJPY`.
 <pre>
 AllowSymbols = EURUSD,USDJPY
 </pre>
+
+The Publishers do not need to log in with a trading password, just log in and using the investor password.
