@@ -9,7 +9,7 @@
 | `MinLots`                 | Limit the minimum lots |
 | `MaxLots`                 | Limit the maximum lots |
 | `PercentLots`             | Lots Percent from Publisher lots |
-| `Slippage`                |  |
+| `Slippage`                | Order Slippage |
 | `AllowOpenTrade`          | Allow open a new order |
 | `AllowCloseTrade`         | Allow close a order |
 | `AllowModifyTrade`        | Allow modify a order |
@@ -22,8 +22,10 @@
 
 | Properties | Description |
 | --- | --- |
-| `Deviation`               |  |
-| `Magic`                   |  |
+| `Deviation`               | Order Deviation |
+| `Magic`                   | Order Magic |
+| `AllowMaxOrders`          | Allow Max Open Orders (Default is no limit) |
+| `AllowMaxPendingOrders`   | Allow Max Open Pending Orders (Default is no limit) |
 
 # Example
 
