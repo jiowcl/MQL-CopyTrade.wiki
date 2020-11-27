@@ -1,4 +1,4 @@
-# Subscriber Options for MT4
+# Subscriber Options for MT4/MT5
 
 | Properties | Description |
 | --- | --- |
@@ -17,6 +17,13 @@
 | `InvertOrder`             | Invert original orders |
 | `MinFreeMargin`           | Minimum free margin to open a new order |
 | `SymbolPrefixAdjust`      | Adjust the Symbol Name between A broker and B broker |
+
+# Subscriber Options for MT5
+
+| Properties | Description |
+| --- | --- |
+| `Deviation`               |  |
+| `Magic`                   |  |
 
 # Example
 
