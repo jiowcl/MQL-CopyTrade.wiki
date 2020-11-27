@@ -7,6 +7,13 @@
 | `ServerReal`              | Under real server |
 | `AllowSymbols`            | Allow trading Symbols |
 
+# Publisher Options for MT5
+
+| Properties | Description |
+| --- | --- |
+| `AllowOrder`             | Allow Open a New Order |
+| `AllowPendingOrder`      | Allow Open a New Pending Order |
+
 # Example
 
 Bind a IP address for MT4 login under Computer IP address `192.168.50.61`.
