@@ -1,4 +1,4 @@
-# Publisher Options for MT4
+# Publisher Options for MT4/MT5
 
 | Properties | Description |
 | --- | --- |
