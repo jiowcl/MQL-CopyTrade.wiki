@@ -22,6 +22,12 @@ Bind a IP address for MT4 login under Computer IP address `192.168.50.61`.
 Server = tcp://*:5559
 </pre>
 
+Execute on real account.
+
+<pre>
+ServerReal = true
+</pre>
+
 Copy Symbol `EURUSD`.
 
 <pre>
