@@ -1,18 +1,18 @@
 # Publisher Options for MT4/MT5
 
-| Properties | Description |
-| --- | --- |
-| `Server`                  | Bind the Publisher server IP address |
-| `ServerDelayMilliseconds` | Push the order to subscriber delay milliseconds |
-| `ServerReal`              | Under real server |
-| `AllowSymbols`            | Allow trading Symbols |
+| Properties | Default Value | Description |
+| --- | --- | --- |
+| `Server`                  | tcp://*:5559 | Bind the Publisher server IP address |
+| `ServerDelayMilliseconds` | 300 | Push the order to subscriber delay milliseconds |
+| `ServerReal`              | false | Under real server |
+| `AllowSymbols`            | | Allow trading Symbols |
 
 # Publisher Options for MT5
 
-| Properties | Description |
-| --- | --- |
-| `AllowOrder`             | Allow Open a New Order |
-| `AllowPendingOrder`      | Allow Open a New Pending Order |
+| Properties | Default Value | Description |
+| --- | --- | --- |
+| `AllowOrder`             | true | Allow Open a New Order |
+| `AllowPendingOrder`      | true | Allow Open a New Pending Order |
 
 # Example
 
