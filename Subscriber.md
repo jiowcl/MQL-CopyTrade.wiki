@@ -35,6 +35,12 @@ Subscribe the order from Computer IP address `192.168.50.61`.
 Server = tcp://192.168.50.61:5559
 </pre>
 
+Execute on real account.
+
+<pre>
+ServerReal = true
+</pre>
+
 Copy Symbol `EURUSD` from Publisher.
 
 <pre>
