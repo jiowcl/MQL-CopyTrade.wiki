@@ -17,6 +17,7 @@
 | `InvertOrder`             | false | Invert original orders |
 | `MinFreeMargin`           | 0.00 | Minimum free margin to open a new order |
 | `SymbolPrefixAdjust`      | | Adjust the Symbol Name between A broker and B broker |
+| `DebugOutput`             | true | Debug Output Message |
 
 # Subscriber Options for MT5
 
