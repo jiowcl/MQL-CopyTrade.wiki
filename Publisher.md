@@ -6,6 +6,7 @@
 | `ServerDelayMilliseconds` | 300 | Push the order to subscriber delay milliseconds |
 | `ServerReal`              | false | Under real server |
 | `AllowSymbols`            | | Allow trading Symbols |
+| `DebugOutput`             | true | Debug Output Message |
 
 # Publisher Options for MT5
 
