@@ -5,7 +5,7 @@
 | `Server`                  | tcp://localhost:5559 | Subscribe the Publisher server IP address |
 | `ServerDelayMilliseconds` | 300 | Subscriber from Publisher delay milliseconds |
 | `ServerReal`              | false | Under real server |
-| `SignalAccount`           | | Subscribe the Publisher MT4 account |
+| `SignalAccount`           | | Subscribe the Publisher MT4/5 account |
 | `MinLots`                 | 0.00 | Limit the minimum lots |
 | `MaxLots`                 | 0.00 | Limit the maximum lots |
 | `PercentLots`             | 100 | Lots Percent from Publisher lots |
