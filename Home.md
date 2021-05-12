@@ -19,7 +19,7 @@ The differences between the open source and Pro versions.
 | Subscriber Free Margin Check                           | V | V |
 | Subscriber Max Opened Orders and Max Opened Lots       |   | V |
 | Subscriber Max Opened Pending Orders (MT5)             |   | V |
-| Subscriber Can Copy From MT4/MT5 Sugnal                |   | V |
+| Subscriber Can Copy From MT4/MT5 Signal                |   | V |
 | Subscriber Custom Trading Hours                        |   | V |
 | Developer Debug Mode                                   |   | V |
 | Quick Installer for Users (Publisher and Subscriber)   |   | V |
